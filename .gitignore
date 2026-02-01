@@ -1,0 +1,4 @@
+﻿permissions.txt
+my_secret_id.env
+build_github_db.py
+__pycache__/
